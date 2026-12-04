@@ -1,6 +1,6 @@
 # AtmoGraph — Supply Chain Ripple Effect Predictor
 
-AtmoGraph helps a supply chain team trace how a reported disruption could affect downstream facilities and companies. The dashboard links news evidence to a directed graph, highlights potentially exposed nodes, and shows the path behind an alert.
+AtmoGraph helps a supply chain team trace how a reported disruption could affect downstream facilities and companies. The dashboard links news evidence to a directed graph, highlights potentially exposed nodes, and shows the path behind an alert
 
 The prototype covers the **Week 1 graph foundation**, **Week 2 disruption monitoring**, and a **Week 3 GraphSAGE experiment**. Exposure measures graph reachability. The Week 3 model estimates delay on simulated scenarios, with real shipment outcomes required for operational evaluation.
 
