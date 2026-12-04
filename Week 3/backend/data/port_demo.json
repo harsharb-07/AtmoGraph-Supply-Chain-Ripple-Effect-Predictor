@@ -1,0 +1,24 @@
+{
+  "nodes": [
+    {
+      "id": "PORT-RTM",
+      "name": "Port of Rotterdam",
+      "kind": "Port",
+      "city": "Rotterdam",
+      "country": "Netherlands",
+      "activity": "Maritime cargo handling",
+      "industry": "Maritime transport",
+      "aliases": [
+        "Rotterdam Port",
+        "Rotterdam seaport"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "PORT-RTM",
+      "target": "SUP-03",
+      "days": 22
+    }
+  ]
+}

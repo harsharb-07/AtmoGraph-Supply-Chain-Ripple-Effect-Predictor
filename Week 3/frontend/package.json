@@ -1,0 +1,18 @@
+{
+  "name": "atmograph-dashboard",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": { "dev": "vite", "build": "vite build" },
+  "dependencies": {
+    "@xyflow/react": "^12.8.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.0.0"
+  }
+}

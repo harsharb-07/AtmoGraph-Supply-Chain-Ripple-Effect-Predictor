@@ -1,0 +1,81 @@
+{
+  "categories": {
+    "strike": [
+      "strike",
+      "strikes",
+      "walkout",
+      "industrial action"
+    ],
+    "shipping disruption": [
+      "shipping disruption",
+      "shipping disruptions",
+      "port closure",
+      "shipping delays"
+    ],
+    "semiconductor shortage": [
+      "chip shortage",
+      "semiconductor shortage"
+    ],
+    "factory shutdown": [
+      "factory shutdown",
+      "factory closure",
+      "production halt"
+    ],
+    "natural disaster": [
+      "flood",
+      "flooding",
+      "earthquake",
+      "typhoon",
+      "hurricane"
+    ],
+    "material shortage": [
+      "material shortage",
+      "raw material shortage"
+    ],
+    "transport delay": [
+      "transportation delays",
+      "transport delay",
+      "transport delays",
+      "rail delays"
+    ],
+    "trade restriction": [
+      "trade restrictions",
+      "trade ban",
+      "export ban",
+      "export restrictions"
+    ]
+  },
+  "ports": [
+    "Port of Rotterdam",
+    "Rotterdam Port",
+    "Rotterdam seaport",
+    "Port of Hamburg",
+    "Hamburg Port",
+    "Port of Antwerp",
+    "Antwerp Port",
+    "Port of Antwerp-Bruges"
+  ],
+  "industries": [
+    "semiconductors",
+    "electronics",
+    "consumer electronics",
+    "automotive",
+    "maritime transport",
+    "steel"
+  ],
+  "severity": [
+    "severe",
+    "major",
+    "critical",
+    "complete",
+    "indefinite"
+  ],
+  "weights": {
+    "base": 0.48,
+    "severity": 0.22,
+    "duration": 0.1,
+    "matched": 0.12,
+    "confirmed": 0.08
+  },
+  "high": 0.7
+}

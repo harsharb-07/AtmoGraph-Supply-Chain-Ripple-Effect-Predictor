@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+Neo4j-*.txt
+credentials*.txt
+*.log
+backend/.local/
+*.sqlite3*
+test-results/

@@ -1,0 +1,243 @@
+[
+  [
+    "Confirmed severe strike at Rotterdam Port for three days",
+    "PORT-RTM",
+    "active",
+    [
+      [
+        "Rotterdam Port",
+        "PORT"
+      ],
+      [
+        "strike",
+        "DISRUPTION"
+      ],
+      [
+        "severe",
+        "SEVERITY"
+      ],
+      [
+        "three days",
+        "DURATION"
+      ]
+    ]
+  ],
+  [
+    "A walkout halted the Port of Rotterdam",
+    "PORT-RTM",
+    "active",
+    [
+      [
+        "Port of Rotterdam",
+        "PORT"
+      ],
+      [
+        "walkout",
+        "DISRUPTION"
+      ]
+    ]
+  ],
+  [
+    "Flooding hits Formosa Circuits in Taiwan",
+    "SUP-02",
+    "active",
+    [
+      [
+        "Flooding",
+        "DISRUPTION"
+      ],
+      [
+        "Formosa Circuits",
+        "SUPPLIER"
+      ],
+      [
+        "Taiwan",
+        "COUNTRY"
+      ]
+    ]
+  ],
+  [
+    "A factory shutdown at Meridian Works on Monday",
+    "MFG-01",
+    "active",
+    [
+      [
+        "factory shutdown",
+        "DISRUPTION"
+      ],
+      [
+        "Meridian Works",
+        "MANUFACTURER"
+      ],
+      [
+        "Monday",
+        "DATE"
+      ]
+    ]
+  ],
+  [
+    "Port of Hamburg faces a strike",
+    null,
+    null,
+    [
+      [
+        "Port of Hamburg",
+        "PORT"
+      ],
+      [
+        "strike",
+        "DISRUPTION"
+      ]
+    ]
+  ],
+  [
+    "Rotterdam celebrates a new art museum",
+    null,
+    null,
+    [
+      [
+        "Rotterdam",
+        "LOCATION"
+      ]
+    ]
+  ],
+  [
+    "Transport delays in Rotterdam",
+    null,
+    null,
+    [
+      [
+        "Transport delays",
+        "DISRUPTION"
+      ],
+      [
+        "Rotterdam",
+        "LOCATION"
+      ]
+    ]
+  ],
+  [
+    "Strike at Rotterdam Port called off",
+    "PORT-RTM",
+    "resolved",
+    [
+      [
+        "Strike",
+        "DISRUPTION"
+      ],
+      [
+        "Rotterdam Port",
+        "PORT"
+      ]
+    ]
+  ],
+  [
+    "A strike at Rotterdam Port may occur",
+    "PORT-RTM",
+    "review",
+    [
+      [
+        "strike",
+        "DISRUPTION"
+      ],
+      [
+        "Rotterdam Port",
+        "PORT"
+      ]
+    ]
+  ],
+  [
+    "The strike at Rotterdam Port ended",
+    "PORT-RTM",
+    "resolved",
+    [
+      [
+        "strike",
+        "DISRUPTION"
+      ],
+      [
+        "Rotterdam Port",
+        "PORT"
+      ]
+    ]
+  ],
+  [
+    "Antwerp Port handles electronics in Europe",
+    null,
+    null,
+    [
+      [
+        "Antwerp Port",
+        "PORT"
+      ],
+      [
+        "electronics",
+        "INDUSTRY"
+      ],
+      [
+        "Europe",
+        "REGION"
+      ]
+    ]
+  ],
+  [
+    "Baseball fans cheer a strike in Rotterdam",
+    null,
+    null,
+    [
+      [
+        "strike",
+        "DISRUPTION"
+      ],
+      [
+        "Rotterdam",
+        "LOCATION"
+      ]
+    ]
+  ],
+  [
+    "No strike at Rotterdam Port",
+    "PORT-RTM",
+    "review",
+    [
+      [
+        "strike",
+        "DISRUPTION"
+      ],
+      [
+        "Rotterdam Port",
+        "PORT"
+      ]
+    ]
+  ],
+  [
+    "Severe typhoon at Lotus Assembly",
+    "MFG-02",
+    "active",
+    [
+      [
+        "Severe",
+        "SEVERITY"
+      ],
+      [
+        "typhoon",
+        "DISRUPTION"
+      ],
+      [
+        "Lotus Assembly",
+        "MANUFACTURER"
+      ]
+    ]
+  ],
+  [
+    "Meridian Works opens a cafeteria",
+    null,
+    null,
+    [
+      [
+        "Meridian Works",
+        "MANUFACTURER"
+      ]
+    ]
+  ]
+]

@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "id": "SUP-01",
+      "name": "Kiso Silicon",
+      "kind": "Supplier",
+      "city": "Nagoya",
+      "country": "Japan",
+      "activity": "Silicon wafers"
+    },
+    {
+      "id": "SUP-02",
+      "name": "Formosa Circuits",
+      "kind": "Supplier",
+      "city": "Hsinchu",
+      "country": "Taiwan",
+      "activity": "Printed circuit boards"
+    },
+    {
+      "id": "SUP-03",
+      "name": "Straits Metals",
+      "kind": "Supplier",
+      "city": "Penang",
+      "country": "Malaysia",
+      "activity": "Precision metal housings"
+    },
+    {
+      "id": "MFG-01",
+      "name": "Meridian Works",
+      "kind": "Factory",
+      "city": "Taichung",
+      "country": "Taiwan",
+      "activity": "Controller assembly"
+    },
+    {
+      "id": "MFG-02",
+      "name": "Lotus Assembly",
+      "kind": "Factory",
+      "city": "Hanoi",
+      "country": "Vietnam",
+      "activity": "Sensor assembly"
+    },
+    {
+      "id": "HUB-01",
+      "name": "Lion City Hub",
+      "kind": "Hub",
+      "city": "Singapore",
+      "country": "Singapore",
+      "activity": "Consolidation and export"
+    },
+    {
+      "id": "HUB-02",
+      "name": "Eastern Gateway",
+      "kind": "Hub",
+      "city": "Chennai",
+      "country": "India",
+      "activity": "Regional distribution"
+    },
+    {
+      "id": "MKT-01",
+      "name": "Deccan Market",
+      "kind": "Market",
+      "city": "Bengaluru",
+      "country": "India",
+      "activity": "Electronics distribution"
+    }
+  ],
+  "edges": [
+    {
+      "source": "SUP-01",
+      "target": "MFG-01",
+      "days": 4
+    },
+    {
+      "source": "SUP-02",
+      "target": "MFG-01",
+      "days": 1
+    },
+    {
+      "source": "SUP-02",
+      "target": "MFG-02",
+      "days": 3
+    },
+    {
+      "source": "SUP-03",
+      "target": "MFG-02",
+      "days": 4
+    },
+    {
+      "source": "MFG-01",
+      "target": "HUB-01",
+      "days": 5
+    },
+    {
+      "source": "MFG-02",
+      "target": "HUB-01",
+      "days": 3
+    },
+    {
+      "source": "MFG-02",
+      "target": "HUB-02",
+      "days": 7
+    },
+    {
+      "source": "HUB-01",
+      "target": "MKT-01",
+      "days": 6
+    },
+    {
+      "source": "HUB-02",
+      "target": "MKT-01",
+      "days": 2
+    }
+  ]
+}

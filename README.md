@@ -2,7 +2,7 @@
 
 AtmoGraph helps a supply chain team trace how a reported disruption could affect downstream facilities and companies. The dashboard links news evidence to a directed graph, highlights potentially exposed nodes, and shows the path behind an alert.
 
-The current prototype covers the **Week 1 graph foundation** and **Week 2 disruption monitoring**. Exposure measures graph reachability. Predicting delivery delays is planned for Week 3 and requires labelled shipment outcomes.
+The prototype covers the **Week 1 graph foundation**, **Week 2 disruption monitoring**, and a **Week 3 GraphSAGE experiment**. Exposure measures graph reachability. The Week 3 model estimates delay on simulated scenarios, with real shipment outcomes required for operational evaluation.
 
 ## What you can do
 
@@ -20,8 +20,9 @@ The current prototype covers the **Week 1 graph foundation** and **Week 2 disrup
 | [Week 2](Week%202/README.md) | News ingestion, NLP, risk and exposure tracking, interactive dashboard and optional SEC data mode. |
 | [Week 2 progress report](Week%202/docs/week-2.md) | API reference, provenance, review walkthrough, test results and Week 3 data checklist. |
 | [SAMPOQ setup guide](Week%202/docs/sec-dataset.md) | Pinned dataset download, company search, SEC walkthrough and browser verification. |
+| [Week 3](Week%203/README.md) | Directed GraphSAGE training, held-out synthetic evaluation, inference API, and the predictive overlay. |
 
-Each week contains a runnable snapshot. Start one week at a time because both use the same default ports.
+Each week contains a runnable snapshot. Weeks 1 and 2 share their default ports, and Week 3 uses ports 8003 and 5174 for a separate local demo.
 
 ## Architecture
 
@@ -120,7 +121,8 @@ These measurements come from the recorded Week 2 Chrome benchmark on one worksta
 
 - [x] **Week 1** — Set up the graph model, API, Neo4j seed and dashboard.
 - [x] **Week 2** — Implement news analysis, risk and exposure tracking, filing-backed paths and interactive exploration.
-- [ ] **Week 3** — Obtain linked shipment outcomes, measure a baseline and evaluate GraphSAGE for delay prediction.
+- [x] **Week 3 prototype** — Train and evaluate GraphSAGE on synthetic scenarios and display downstream delay estimates.
+- [ ] **Week 3 real-data validation** — Obtain linked shipment outcomes and compare the model against a time-based baseline on real deliveries.
 - [ ] **Week 4** — Add real-time updates, forecast timelines, deployment and end-to-end release checks.
 
 This is a review prototype. The data sources have partial coverage, and exposure paths can only follow relationships in the loaded graph.
